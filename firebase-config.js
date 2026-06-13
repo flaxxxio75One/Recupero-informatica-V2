@@ -5,7 +5,7 @@
 // 4. Sostituisci enabled: false con enabled: true
 
 const FIREBASE_SETTINGS = {
-  enabled: false,
+  enabled: true,
   studentId: "arianna",
   firebaseConfig: {
     apiKey: "INCOLLA_QUI",
